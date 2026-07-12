@@ -1,102 +1,199 @@
-# Hi, I'm Nikhil Kumar 👋
+<h1 align="center">Hi 👋, I'm Nikhil Kumar</h1>
 
-## Full Stack Developer | AI/ML Enthusiast
+<h3 align="center">
+Full Stack Developer | AI/ML Enthusiast | Problem Solver
+</h3>
 
-I am a B.Tech student passionate about building scalable web applications and AI-powered solutions.  
-I enjoy working on backend systems, machine learning projects, and solving real-world problems through technology.
-
----
-
-## 🚀 Tech Stack
-
-### Programming Languages
-- C++
-- Python
-- JavaScript
-- TypeScript
-
-### Frontend Development
-- React.js
-- React Native
-- HTML5
-- CSS3
-
-### Backend Development
-- Node.js
-- Express.js
-- REST APIs
-- MongoDB
-- SQLite
-
-### AI / Machine Learning
-- PyTorch
-- NumPy
-- Pandas
-- Machine Learning
-- Deep Learning
-- Generative AI
-
-### Tools
-- Git & GitHub
-- VS Code
-- Postman
-- Jupyter Notebook
+<p align="center">
+Building scalable web applications and AI-powered solutions to solve real-world problems.
+</p>
 
 ---
 
-## 💻 Featured Projects
+## 👨‍💻 About Me
 
-### 🚀 InterviewForgeAI
-AI-powered interview preparation platform that generates personalized interviews, evaluates answers, and provides feedback.
-
-**Tech:** React, TypeScript, Node.js, Express.js, MongoDB, Gemini AI
-
----
-
-### 🧠 Neural Network From Scratch
-Implementation of a neural network using NumPy to understand deep learning fundamentals from the ground up.
-
-**Tech:** Python, NumPy
+- 🎓 B.Tech Student passionate about software development and artificial intelligence
+- 💻 Interested in Full Stack Development, Backend Engineering, and Machine Learning
+- 🚀 Building AI-powered applications using modern technologies
+- 🧠 Strong foundation in Data Structures and Algorithms
+- 🔍 Always exploring new technologies and improving my engineering skills
 
 ---
 
-### 📄 Dynamic PDF RAG
-Document question-answering system using Retrieval Augmented Generation (RAG) for interacting with PDF documents.
+# 🚀 Tech Stack
 
-**Tech:** Python, AI, RAG
+## Programming Languages
+
+<p>
+C++ • Python • JavaScript • TypeScript
+</p>
+
+## Frontend Development
+
+<p>
+React.js • React Native • HTML5 • CSS3
+</p>
+
+## Backend Development
+
+<p>
+Node.js • Express.js • REST APIs • MongoDB • SQLite
+</p>
+
+## AI / Machine Learning
+
+<p>
+PyTorch • NumPy • Pandas • Machine Learning • Deep Learning • Generative AI
+</p>
+
+## Tools & Platforms
+
+<p>
+Git • GitHub • VS Code • Postman • Jupyter Notebook
+</p>
 
 ---
 
-### 🔢 PyTorch MNIST Classifier
-CNN-based handwritten digit classification model built using PyTorch.
+# 🚀 Featured Projects
 
-**Accuracy:** 99%+
+## 🤖 InterviewForgeAI
 
-**Tech:** Python, PyTorch
+AI-powered interview preparation platform that generates personalized interviews, evaluates answers, and provides detailed feedback.
+
+### Features:
+- User authentication with JWT
+- Resume parsing and analysis
+- AI-generated interview questions
+- Automated answer evaluation
+- Interview performance reports
+
+**Tech Stack:**
+
+React • TypeScript • Node.js • Express.js • MongoDB • Gemini AI
+
+🔗 Repository:
+https://github.com/Nikhil42865/InterviewForgeAI
+
 
 ---
 
-## 📊 Coding Profiles
+## 🧠 Neural Network From Scratch
 
-- Solved 330+ problems on LeetCode
-- Strong foundation in Data Structures and Algorithms
+Implemented a neural network from scratch using NumPy to understand the fundamentals of deep learning.
+
+### Concepts Covered:
+- Forward propagation
+- Backpropagation
+- Gradient descent
+- Activation functions
+- Loss functions
+
+**Tech Stack:**
+
+Python • NumPy
+
+🔗 Repository:
+https://github.com/Nikhil42865/neural-network-from-scratch
+
 
 ---
 
-## 🌱 Currently Learning
+## 📄 Dynamic PDF RAG
 
-- Advanced Backend Architecture
+A document question-answering system using Retrieval Augmented Generation (RAG) that allows users to interact with PDF documents.
+
+### Features:
+- PDF document processing
+- Semantic search
+- Context-based responses
+- AI-powered document interaction
+
+**Tech Stack:**
+
+Python • AI • RAG • LLMs
+
+🔗 Repository:
+https://github.com/Nikhil42865/dynamic-pdf-rag
+
+
+---
+
+## 🔢 PyTorch MNIST Classifier
+
+A Convolutional Neural Network based handwritten digit classifier built using PyTorch.
+
+### Results:
+
+✅ Accuracy: 99%+
+
+**Tech Stack:**
+
+Python • PyTorch • CNN
+
+🔗 Repository:
+https://github.com/Nikhil42865/pytorch-mnist-classifier
+
+
+---
+
+# 🧩 Competitive Programming
+
+- Solved **410+ problems on LeetCode**
+- Strong understanding of Data Structures and Algorithms
+- Regularly practicing problem solving
+
+---
+
+# 🔭 Currently Working On
+
+## InterviewForgeAI
+
+Improving an AI-powered interview platform with:
+
+- Better AI evaluation
+- Interview analytics
+- Resume-based question generation
+- Scalable backend architecture
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Nikhil42865&show_icons=true&theme=transparent"/>
+
+</p>
+
+
+---
+
+# 🌱 Currently Learning
+
 - System Design
-- Generative AI Applications
+- Advanced Backend Architecture
 - Cloud Deployment
+- Generative AI Applications
+
 
 ---
 
-## 📫 Connect With Me
+# 📫 Connect With Me
 
-- GitHub: https://github.com/Nikhil42865
-- LinkedIn: Add your LinkedIn link here
+<p>
+
+GitHub:
+https://github.com/Nikhil42865
+
+LinkedIn:
+https://www.linkedin.com/in/nikhilkumar-ai/
+
+LeetCode:
+https://leetcode.com/u/Nikhil_ku/
+
+</p>
+
 
 ---
 
-⭐ Feel free to explore my repositories and follow my development journey!
+⭐ Thanks for visiting my profile!
